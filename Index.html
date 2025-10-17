@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LogistiMaster</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <h1>🚚 LogistiMaster</h1>
+  <div id="game-container">
+    <canvas id="performanceChart"></canvas>
+    <div id="map">
+      <p><strong>Mapa Logístico:</strong></p>
+      <ul>
+        <li>📦 Armazém A</li>
+        <li>📦 Armazém B</li>
+        <li>🏠 Cliente 1</li>
+        <li>🏠 Cliente 2</li>
+      </ul>
+    </div>
+    <div id="controls">
+      <button onclick="sendDelivery('A', 'Cliente 1')">Enviar de A → Cliente 1</button>
+      <button onclick="sendDelivery('B', 'Cliente 2')">Enviar de B → Cliente 2</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
